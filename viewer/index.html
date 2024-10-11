@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elevation notebook</title>
+  <style>/*style*/</style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Elevation notebook</h1>
+      <div id="totals"></div>
+    </header>
+    <noscript>Enable JavaScript to inspect the route locally.</noscript>
+    <div class="views">
+      <figure>
+        <figcaption>Profile · m by km <span id="filter"></span></figcaption>
+        <svg id="profile" viewBox="0 0 640 300" role="img" aria-label="Elevation in metres by distance"></svg>
+      </figure>
+      <figure>
+        <figcaption>Trace <span>North up · local metres</span></figcaption>
+        <svg id="map" viewBox="0 0 360 300" role="img" aria-label="Track shape in a local east and north projection"></svg>
+      </figure>
+    </div>
+    <label for="scrub" id="reading">Track point</label>
+    <input id="scrub" type="range" min="0" step="1" value="0">
+    <p>Drag the slider or tap a plot to place the marker. Pick a climb to highlight its full length.</p>
+    <div class="details">
+      <section>
+        <h2>Climbs</h2>
+        <table>
+          <thead><tr><th>From km</th><th>To km</th><th>Rise</th><th>Avg grade</th></tr></thead>
+          <tbody id="climbs"></tbody>
+        </table>
+      </section>
+      <section>
+        <h2>Field notes</h2>
+        <p id="notes"></p>
+        <p id="quality"></p>
+        <p>Section breaks have no travel distance. A gap in height readings breaks a climb even when the path continues.</p>
+      </section>
+    </div>
+  </main>
+  <script>
+    const data = /*track*/;
+    /*logic*/
+  </script>
+</body>
+</html>
